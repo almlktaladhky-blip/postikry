@@ -1,1 +1,226 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>موقعي الأول</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>عنوان الموقع</h1>
+
+        <nav>
+            <a href="#home">الرئيسية</a>
+            <a href="#about">من نحن</a>
+            <a href="#gallery">معرض الصور</a>
+            <a href="#media">الوسائط</a>
+            <a href="#contact">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- HOME -->
+        <section id="home">
+            <h2>مرحباً بك في موقعي</h2>
+            <p>أهلاً بك في موقعنا الإلكتروني.</p>
+
+            <img
+                src="assets/images/main-photo.jpg"
+                alt="الصورة الرئيسية"
+            >
+
+            <button type="button">ابدأ الآن</button>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about">
+            <article>
+                <h2>عن الموقع</h2>
+                <p>هنا نكتب معلومات الموقع.</p>
+            </article>
+        </section>
+
+        <!-- IMAGE GALLERY -->
+        <section id="gallery">
+            <h2>معرض الصور</h2>
+
+            <figure>
+                <img src="assets/images/photo-1.jpg" alt="الصورة الأولى">
+                <figcaption>الصورة الأولى</figcaption>
+            </figure>
+
+            <figure>
+                <img src="assets/images/photo-2.jpg" alt="الصورة الثانية">
+                <figcaption>الصورة الثانية</figcaption>
+            </figure>
+
+            <figure>
+                <img src="assets/images/photo-3.jpg" alt="الصورة الثالثة">
+                <figcaption>الصورة الثالثة</figcaption>
+            </figure>
+        </section>
+
+        <!-- MEDIA -->
+        <section id="media">
+
+            <h2>الفيديوهات</h2>
+
+            <video controls width="100%">
+                <source
+                    src="assets/videos/video-1.mp4"
+                    type="video/mp4"
+                >
+                المتصفح لا يدعم تشغيل الفيديو.
+            </video>
+
+            <h2>الملفات الصوتية</h2>
+
+            <audio controls>
+                <source
+                    src="assets/audio/music-1.mp3"
+                    type="audio/mpeg"
+                >
+                المتصفح لا يدعم تشغيل الصوت.
+            </audio>
+
+        </section>
+
+        <!-- MINI RADIO PLAYER -->
+        <aside id="radio-player">
+
+            <h2>My Little Radio</h2>
+
+            <div class="radio-screen">
+                <p>NOW PLAYING</p>
+                <h3>اسم المقطع الصوتي</h3>
+            </div>
+
+            <audio id="radio-audio">
+                <source
+                    src="assets/audio/radio-music.mp3"
+                    type="audio/mpeg"
+                >
+            </audio>
+
+            <button type="button" id="radio-play">
+                تشغيل
+            </button>
+
+            <button type="button" id="radio-pause">
+                إيقاف مؤقت
+            </button>
+
+        </aside>
+
+        <!-- CONTACT FORM -->
+        <section id="contact">
+            <h2>تواصل معنا</h2>
+
+            <form>
+                <input
+                    type="text"
+                    placeholder="اكتب اسمك"
+                >
+
+                <input
+                    type="email"
+                    placeholder="اكتب بريدك الإلكتروني"
+                >
+
+                <textarea placeholder="اكتب رسالتك"></textarea>
+
+                <button type="submit">إرسال</button>
+            </form>
+        </section>
+
+        <!-- DETAILS -->
+        <section>
+            <details>
+                <summary>اضغط لمعرفة المزيد</summary>
+                <p>معلومات إضافية.</p>
+            </details>
+        </section>
+
+        <!-- DIALOG -->
+        <dialog id="my-dialog">
+            <p>مرحباً بك في موقعنا.</p>
+            <button type="button">إغلاق</button>
+        </dialog>
+
+        <!-- PROGRESS -->
+        <section>
+            <h2>شريط التقدم</h2>
+            <progress value="60" max="100"></progress>
+        </section>
+
+        <!-- METER -->
+        <section>
+            <h2>مقياس</h2>
+            <meter value="0.7">70%</meter>
+        </section>
+
+        <!-- TIME -->
+        <section>
+            <time datetime="2026-12-31">
+                31 ديسمبر 2026
+            </time>
+        </section>
+
+        <!-- IFRAME -->
+        <section>
+            <iframe
+                src="about:blank"
+                title="إطار محتوى"
+                width="100%"
+                height="200"
+            ></iframe>
+        </section>
+
+        <!-- CANVAS -->
+        <canvas
+            id="myCanvas"
+            width="300"
+            height="150"
+        ></canvas>
+
+        <!-- SVG -->
+        <svg
+            width="100"
+            height="100"
+            viewBox="0 0 100 100"
+        >
+            <circle
+                cx="50"
+                cy="50"
+                r="40"
+                fill="gold"
+            />
+        </svg>
+
+        <!-- TEMPLATE -->
+        <template id="myTemplate">
+            <p>عنصر قابل لإعادة الاستخدام</p>
+        </template>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
